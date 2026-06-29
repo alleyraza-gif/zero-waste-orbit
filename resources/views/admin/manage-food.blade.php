@@ -77,7 +77,7 @@
                                 @csrf
                                 @method('DELETE')
                                 <button class="px-3 py-1 bg-red-600 hover:bg-red-700 text-white rounded text-sm">
-                                    accept
+                                    Reject
                                 </button>
                             </form>
 
