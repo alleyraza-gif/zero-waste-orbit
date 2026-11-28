@@ -13,7 +13,13 @@ A full-stack web platform connecting **food donors, volunteers, and administrato
 - **Database:** MySQL
 
 ## ⚙️ Local Setup
-1. Clone the repository:
-   ```bash
-   git clone [https://github.com/alleyraza-gif/zero-waste-orbit.git](https://github.com/alleyraza-gif/zero-waste-orbit.git)
-   cd zero-waste-orbit
+1. Clone the repository, install dependencies, and run the server:
+```bash
+git clone https://github.com/alleyraza-gif/zero-waste-orbit.git
+cd zero-waste-orbit
+composer install
+npm install && npm run build
+cp .env.example .env
+php artisan key:generate
+php artisan migrate
+php artisan serve
